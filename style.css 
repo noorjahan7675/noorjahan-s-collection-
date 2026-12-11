@@ -1,0 +1,87 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #faf7ff;
+  color: #29183d;
+}
+
+header {
+  background: linear-gradient(135deg, #291440, #7745a8);
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 10px;
+  color: #e5d5f7;
+}
+
+main {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 45px 25px;
+  text-align: center;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 12px 40px #512b8115;
+}
+
+main h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #59317e;
+  margin-bottom: 15px;
+}
+
+main p {
+  color: #82758e;
+  margin-bottom: 25px;
+}
+
+button {
+  background: linear-gradient(135deg, #7142a2, #a276cf);
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 30px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px #7142a255;
+}
+
+@media(max-width:600px) {
+  main {
+    margin: 30px 15px;
+    padding: 35px 18px;
+  }
+
+  main h2 {
+    font-size: 25px;
+  }
+
+  header h1 {
+    font-size: 23px;
+  }
+}
